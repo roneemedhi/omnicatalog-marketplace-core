@@ -1,0 +1,95 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['Fraunces', 'Georgia', 'serif'],
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        ink: {
+          50: '#f6f6f4',
+          100: '#e9e8e3',
+          200: '#d3d1c8',
+          300: '#b0ada0',
+          400: '#87836f',
+          500: '#6b674f',
+          600: '#534f3b',
+          700: '#3e3b2d',
+          800: '#2a2820',
+          900: '#1a1813',
+          950: '#0f0e0a',
+        },
+        clay: {
+          50: '#fbf4ef',
+          100: '#f5e3d6',
+          200: '#ecc6ad',
+          300: '#e0a17c',
+          400: '#d17c4f',
+          500: '#c25f33',
+          600: '#a8482a',
+          700: '#863828',
+          800: '#6c2f27',
+          900: '#582a26',
+          950: '#301513',
+        },
+        sage: {
+          50: '#f3f6f1',
+          100: '#e4ebe0',
+          200: '#c9d7c2',
+          300: '#a4bb99',
+          400: '#7d9a70',
+          500: '#5f7d54',
+          600: '#4a6543',
+          700: '#3b5137',
+          800: '#30402e',
+          900: '#283528',
+          950: '#141d14',
+        },
+        sand: {
+          50: '#faf8f3',
+          100: '#f3eee2',
+          200: '#e7dcc4',
+          300: '#d6c4a0',
+          400: '#c4ab78',
+          500: '#b5965c',
+          600: '#a07d4a',
+          700: '#84633e',
+          800: '#6c5036',
+          900: '#5a4430',
+        },
+      },
+      boxShadow: {
+        card: '0 1px 2px rgba(26,24,19,0.04), 0 8px 24px -12px rgba(26,24,19,0.12)',
+        'card-hover': '0 4px 8px rgba(26,24,19,0.06), 0 20px 40px -16px rgba(26,24,19,0.22)',
+        inset: 'inset 0 0 0 1px rgba(26,24,19,0.08)',
+      },
+      keyframes: {
+        'fade-up': {
+          '0%': { opacity: '0', transform: 'translateY(8px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'expand-down': {
+          '0%': { opacity: '0', maxHeight: '0' },
+          '100%': { opacity: '1', maxHeight: '600px' },
+        },
+        'pulse-soft': {
+          '0%,100%': { opacity: '1' },
+          '50%': { opacity: '0.55' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
+        },
+      },
+      animation: {
+        'fade-up': 'fade-up 0.4s ease-out both',
+        'expand-down': 'expand-down 0.35s ease-out both',
+        'pulse-soft': 'pulse-soft 2s ease-in-out infinite',
+        shimmer: 'shimmer 1.6s linear infinite',
+      },
+    },
+  },
+  plugins: [],
+};
