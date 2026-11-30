@@ -2,7 +2,8 @@
 
 > **Multi-vendor e-commerce catalog engine and omnichannel inventory management core.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://omnicatalog-multi-ve-7rqk.bolt.host)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **OmniCatalog** models the core product architecture of a multi-vendor marketplace—synchronizing seller SKU onboarding, variant normalization, real-time stock allocation, and omnichannel storefront publishing.
